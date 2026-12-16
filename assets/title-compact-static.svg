@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img" aria-labelledby="title">
+  <title id="title">Hello hello. jassdingk.</title>
+  <style>
+    .lead { fill: #b08d44; font-family: Inconsolata, Consolas, monospace; font-size: 52px; font-weight: 500; }
+    .sub  { fill: #58a6cc; font-family: Inconsolata, Consolas, monospace; font-size: 52px; font-weight: 500; }
+    .rule { stroke: #6ec1e4; stroke-opacity: 0.45; stroke-width: 2; }
+    @media (prefers-color-scheme: dark) {
+      .lead { fill: #e8d090; }
+      .sub  { fill: #8fd8f5; }
+      .rule { stroke: #8fd8f5; stroke-opacity: 0.5; }
+    }
+  </style>
+  <text class="lead" x="340" y="68" text-anchor="middle">Hello hello</text>
+  <text class="sub" x="340" y="138" text-anchor="middle">jassdingk</text>
+  <line class="rule" x1="210" y1="158" x2="470" y2="158" />
+</svg>

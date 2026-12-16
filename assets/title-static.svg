@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="140" viewBox="0 0 1300 140" role="img" aria-labelledby="title">
+  <title id="title">Hello hello. I'm jassdingk — Not a dreamer, always a builder.</title>
+  <style>
+    .lead { fill: #b08d44; font-family: Inconsolata, Consolas, monospace; font-size: 46px; font-weight: 500; }
+    .sub  { fill: #58a6cc; font-family: Inconsolata, Consolas, monospace; font-size: 46px; font-weight: 500; }
+    .rule { stroke: #6ec1e4; stroke-opacity: 0.45; stroke-width: 2; }
+    @media (prefers-color-scheme: dark) {
+      .lead { fill: #e8d090; }
+      .sub  { fill: #8fd8f5; }
+      .rule { stroke: #8fd8f5; stroke-opacity: 0.5; }
+    }
+  </style>
+  <text class="lead" x="650" y="54" text-anchor="middle">Hello hello</text>
+  <text class="sub" x="650" y="112" text-anchor="middle">I'm jassdingk · Action over Words</text>
+  <line class="rule" x1="470" y1="128" x2="830" y2="128" />
+</svg>

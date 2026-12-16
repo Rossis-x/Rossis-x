@@ -1,0 +1,38 @@
+{
+  "palette": {
+    "theme": "soft-gold-and-ice-blue",
+    "softGoldLight": "#b08d44",
+    "softGoldDark": "#e8d090",
+    "softGoldBadge": "#d4b46a",
+    "iceBlueLight": "#5ab4dc",
+    "iceBlueDark": "#7ed4f7",
+    "iceBlueBadge": "#6ec1e4",
+    "mistBlueBadge": "#7ea8be"
+  },
+  "assets": [
+    {
+      "path": "assets/profile.jpg",
+      "source": "user-provided",
+      "bytes": 255462,
+      "sha256": "eac6b722a3e802ff1ba2486dcacceeb7f490c279f974d2e81cc68a52718feb98",
+      "license": "User-provided artwork (excluded from MIT license)"
+    },
+    {
+      "path": "assets/kyubey-still.png",
+      "source": "static first-frame fallback for innng/innng assets/kyubey.gif",
+      "bytes": 2737,
+      "sha256": "e1bb62f4c72618d3203b76ba79e8792839d495937f587475d1af851eac6e9966",
+      "license": "Third-party animation frame (excluded from MIT license)"
+    },
+    {
+      "path": "assets/title-static.svg",
+      "source": "authored-for-jassdingk",
+      "license": "MIT"
+    },
+    {
+      "path": "assets/title-compact-static.svg",
+      "source": "authored-for-jassdingk",
+      "license": "MIT"
+    }
+  ]
+}
