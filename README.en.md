@@ -39,7 +39,7 @@
 
 Focused on **Windows desktop plugins, AI agent tooling, and local-first productivity workbenches** — shipping practical software driven by real daily workflows rather than empty ideas.
 
-Currently focused on **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr)** (a full-featured File Manager plugin for Atoll with multi-format preview, floating stash sub-island, Liquid Glass styling, local port inspector, and multi-agent artifact library, published on [npm](https://www.npmjs.com/package/atoll-plugin-filemgr)), alongside **[c-c-sourcemap](https://github.com/Rossis-x/c-c-sourcemap)** and the broader Atoll / DSH desktop ecosystem.
+Currently focused on **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr)** (a full-featured File Manager plugin for Atoll with multi-format preview, floating stash sub-island, Liquid Glass styling, local port inspector, and multi-agent artifact library, published on [npm](https://www.npmjs.com/package/atoll-plugin-filemgr)), alongside the broader Atoll / DSH desktop and AI agent ecosystem.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rossis-x/Rossis-x/output/github-contribution-grid-snake-dark.svg" />
@@ -91,16 +91,14 @@ Currently focused on **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-
 | Project | Summary | Stack |
 |---------|---------|-------|
 | **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr)** | File Manager plugin for Atoll (formerly FISH Dock): directory explorer, recursive filter, multi-format preview, floating stash sub-island, port visualizer, multi-agent artifact hub &amp; Liquid Glass UI | JavaScript · Node.js · PowerShell · CSS |
-| **[c-c-sourcemap](https://github.com/Rossis-x/c-c-sourcemap)** | TypeScript source-map exploration and tooling | TypeScript |
 
 ## 📊 Repository Overview
 
-Tiers: **🟢 Core Active** = actively iterated flagship projects; **🔵 Maintained** = personal tools and experiments; **🟡 Ecosystem Fork / Mirror** = ecosystem tracking forks and archival mirrors.
+Tiers: **🟢 Core Active** = actively iterated flagship projects; **🟡 Ecosystem Fork / Mirror** = ecosystem tracking forks and archival mirrors.
 
 | Project | Status | Language | Description |
 |---------|:------:|----------|-------------|
 | [atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr) | 🟢 Core Active | JavaScript | Atoll File Manager workbench plugin ([npm](https://www.npmjs.com/package/atoll-plugin-filemgr)) |
-| [c-c-sourcemap](https://github.com/Rossis-x/c-c-sourcemap) | 🔵 Maintained | TypeScript | TypeScript source-map tooling |
 | [FISH-Dock](https://github.com/Rossis-x/FISH-Dock) | 🟡 Ecosystem (Fork) | Rust | Windows AI desktop host (Rust + Tauri, tracking plugin APIs &amp; window hooks) |
 | [dsh-wallpaper-engine](https://github.com/Rossis-x/dsh-wallpaper-engine) | 🟡 Ecosystem (Fork) | JavaScript | Dynamic wallpaper &amp; Liquid Glass engine for DSH |
 | [IslandX](https://github.com/Rossis-x/IslandX) | 🟡 Ecosystem (Fork) | C# | Dynamic Island on Windows (G3 corners &amp; spring physics reference) |

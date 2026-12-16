@@ -39,7 +39,7 @@
 
 专注 **Windows 桌面插件、AI Agent 工具链与本地效率工作台**。少谈宏大叙事，用真实场景和可运行的代码把顺手的小工具一步步落地。
 
-当前核心主力构建 **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr)**（Atoll 文件管理插件：目录浏览与多格式预览、暂存子灵动岛、液态玻璃外观、本机端口可视化与多 Agent 产物汇总库，同步发布于 [npm](https://www.npmjs.com/package/atoll-plugin-filemgr)），并持续探索 **[c-c-sourcemap](https://github.com/Rossis-x/c-c-sourcemap)** 及 Atoll / DSH 周边桌面生态。
+当前核心主力构建 **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr)**（Atoll 文件管理插件：目录浏览与多格式预览、暂存子灵动岛、液态玻璃外观、本机端口可视化与多 Agent 产物汇总库，同步发布于 [npm](https://www.npmjs.com/package/atoll-plugin-filemgr)），并持续探索 Atoll / DSH 周边桌面与 AI Agent 生态。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rossis-x/Rossis-x/output/github-contribution-grid-snake-dark.svg" />
@@ -91,16 +91,14 @@
 | 项目 | 一句话定位 | 技术栈 |
 |------|------------|--------|
 | **[atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr)** | Atoll（原 FISH Dock）文件管理插件：目录浏览 + 递归分类筛选 + 多格式预览 + 暂存子灵动岛 + 本机端口可视化 + 多 Agent 产物与脚本库 + 官方同款液态玻璃外观 | JavaScript · Node.js · PowerShell · CSS |
-| **[c-c-sourcemap](https://github.com/Rossis-x/c-c-sourcemap)** | TypeScript 源码映射与工程化实验项目 | TypeScript |
 
 ## 📊 全仓分级与维护状态总览
 
-维护分级口径：**🟢 核心主力（Core Active）**＝持续高频迭代的原创旗舰项目；**🔵 常规维护（Maintained）**＝持续实验与跟进的个人仓库；**🟡 生态跟进 / 镜像（Fork & Mirror）**＝围绕桌面宿主、动态壁纸、灵动岛与 Agent 逆向生态的学习 Fork 与仓库留档。
+维护分级口径：**🟢 核心主力（Core Active）**＝持续高频迭代的原创旗舰项目；**🟡 生态跟进 / 镜像（Fork & Mirror）**＝围绕桌面宿主、动态壁纸、灵动岛与 Agent 逆向生态的学习 Fork 与仓库留档。
 
 | 项目 | 维护等级 | 语言 | 说明 |
 |------|:--------:|------|------|
 | [atoll-plugin-filemgr](https://github.com/Rossis-x/atoll-plugin-filemgr) | 🟢 核心主力 | JavaScript | Atoll 文件管理插件与本地工作台（含暂存子灵动岛、端口监控、多 Agent 产物库，[npm 包](https://www.npmjs.com/package/atoll-plugin-filemgr)） |
-| [c-c-sourcemap](https://github.com/Rossis-x/c-c-sourcemap) | 🔵 常规维护 | TypeScript | TypeScript 源码映射与工程探索工具 |
 | [FISH-Dock](https://github.com/Rossis-x/FISH-Dock) | 🟡 生态跟进（Fork） | Rust | Windows AI 桌面宿主（基于 Tauri + Rust，跟进宿主插件 API 与窗口 Hook） |
 | [dsh-wallpaper-engine](https://github.com/Rossis-x/dsh-wallpaper-engine) | 🟡 生态跟进（Fork） | JavaScript | DSH 动态壁纸与 iOS 风格液态玻璃引擎 |
 | [IslandX](https://github.com/Rossis-x/IslandX) | 🟡 生态跟进（Fork） | C# | Windows 平台「流体云」灵动岛（G3 圆角与弹簧形变参考） |
