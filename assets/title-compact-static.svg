@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="180" viewBox="0 0 680 180" role="img" aria-labelledby="title">
-  <title id="title">Hello hello. jassdingk.</title>
+  <title id="title">Hello hello. Rossis-x.</title>
   <style>
     .lead { fill: #b08d44; font-family: Inconsolata, Consolas, monospace; font-size: 52px; font-weight: 500; }
     .sub  { fill: #58a6cc; font-family: Inconsolata, Consolas, monospace; font-size: 52px; font-weight: 500; }
@@ -11,6 +11,6 @@
     }
   </style>
   <text class="lead" x="340" y="68" text-anchor="middle">Hello hello</text>
-  <text class="sub" x="340" y="138" text-anchor="middle">jassdingk</text>
+  <text class="sub" x="340" y="138" text-anchor="middle">Rossis-x</text>
   <line class="rule" x1="210" y1="158" x2="470" y2="158" />
 </svg>

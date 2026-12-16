@@ -20,13 +20,13 @@ test('required local assets exist', () => {
   }
 })
 
-test('both READMEs use jassdingk identity, slogan, email, and soft-gold + ice-blue palette', () => {
+test('both READMEs use Rossis-x identity, slogan, email, and soft-gold + ice-blue palette', () => {
   assert.match(zh, /不为空想家，只做行动派/)
   assert.match(en, /Not a dreamer, always a builder/)
   for (const [name, content] of [['README.md', zh], ['README.en.md', en]]) {
-    assert.match(content, /jassdingk\/jassdingk\/output\/github-contribution-grid-snake\.svg/, `${name}: snake svg owner`)
-    assert.match(content, /jassdingk\/jassdingk\/output\/metrics\.left\.svg/, `${name}: metrics.left owner`)
-    assert.match(content, /jassdingk\/jassdingk\/output\/metrics\.right\.svg/, `${name}: metrics.right owner`)
+    assert.match(content, /Rossis-x\/Rossis-x\/output\/github-contribution-grid-snake\.svg/, `${name}: snake svg owner`)
+    assert.match(content, /Rossis-x\/Rossis-x\/output\/metrics\.left\.svg/, `${name}: metrics.left owner`)
+    assert.match(content, /Rossis-x\/Rossis-x\/output\/metrics\.right\.svg/, `${name}: metrics.right owner`)
     assert.match(content, /2943404064@qq\.com/, `${name}: email`)
     assert.match(content, /color=E8D090/, `${name}: dark soft-gold typing color`)
     assert.match(content, /color=B08D44/, `${name}: light soft-gold typing color`)

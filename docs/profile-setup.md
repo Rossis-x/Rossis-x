@@ -1,14 +1,14 @@
-# jassdingk 主页动画与统计启用指南
+# Rossis-x 主页动画与统计启用指南
 
-本仓库是 GitHub 个人主页特殊仓库 **`jassdingk/jassdingk`**。推送到 GitHub 后，你的个人主页（`https://github.com/jassdingk`）会自动展示根目录的 `README.md`。
+本仓库是 GitHub 个人主页特殊仓库 **`Rossis-x/Rossis-x`**。推送到 GitHub 后，你的个人主页（`https://github.com/Rossis-x`）会自动展示根目录的 `README.md`。
 
 ## 一、首次创建并推送仓库
 
-1. 在 GitHub 上新建一个 **Public（公开）** 仓库，名称必须与用户名完全一致：**`jassdingk`**（不要勾选 Initialize with README，保持空仓库）。
-2. 在本地目录 `F:\AGY REP\jassdingk` 推送 `main` 分支：
+1. 在 GitHub 上新建一个 **Public（公开）** 仓库，名称必须与用户名完全一致：**`Rossis-x`**（不要勾选 Initialize with README，保持空仓库）。
+2. 在本地目录 `F:\AGY REP\Rossis-x` 推送 `main` 分支：
 
 ```powershell
-cd "F:\AGY REP\jassdingk"
+cd "F:\AGY REP\Rossis-x"
 git push -u origin main
 ```
 
@@ -18,7 +18,7 @@ git push -u origin main
 
 `.github/workflows/snake.yml` 仅使用 GitHub 自动注入的 `GITHUB_TOKEN`：
 
-1. 打开 `https://github.com/jassdingk/jassdingk/actions`。
+1. 打开 `https://github.com/Rossis-x/Rossis-x/actions`。
 2. 选择 **Generate contribution snake** → 点击 **Run workflow** 手动触发一次。
 3. 运行完成后，`output` 分支会生成淡金配冰蓝配色的 `github-contribution-grid-snake.svg` 与 `github-contribution-grid-snake-dark.svg`，之后每天北京时间 `08:00` 自动更新。
 
@@ -28,7 +28,7 @@ git push -u origin main
 
 1. 打开 [GitHub Classic Tokens 页面](https://github.com/settings/tokens) → 点击 **Generate new token (classic)**。
 2. **重要**：必须使用 **classic** 令牌（`lowlighter/metrics` 暂不支持 fine-grained token），且 **不要勾选任何 scope**（仅读取公开资料即可）。建议设置 90 天或 1 年有效期。
-3. 打开仓库 Secret 设置页面：`https://github.com/jassdingk/jassdingk/settings/secrets/actions` → **New repository secret**：
+3. 打开仓库 Secret 设置页面：`https://github.com/Rossis-x/Rossis-x/settings/secrets/actions` → **New repository secret**：
    - Name：`METRICS_TOKEN`
    - Secret：粘贴刚才创建的 classic 令牌
 4. 回到 **Actions** 页面 → 选择 **Generate profile metrics** → 点击 **Run workflow** 手动跑一次。
